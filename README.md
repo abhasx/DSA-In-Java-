@@ -153,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/abhasx/DSA-In-Java-/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/abhasx/DSA-In-Java-/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/abhasx/DSA-In-Java-/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
+| [3983-subsequence-after-one-replacement](https://github.com/abhasx/DSA-In-Java-/tree/master/3983-subsequence-after-one-replacement) |
 ## String
 |  |
 | ------- |
@@ -181,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3348-smallest-divisible-digit-product-ii](https://github.com/abhasx/DSA-In-Java-/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3498-reverse-degree-of-a-string](https://github.com/abhasx/DSA-In-Java-/tree/master/3498-reverse-degree-of-a-string) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/abhasx/DSA-In-Java-/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3983-subsequence-after-one-replacement](https://github.com/abhasx/DSA-In-Java-/tree/master/3983-subsequence-after-one-replacement) |
 ## Math
 |  |
 | ------- |
