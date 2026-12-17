@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3718-smallest-missing-multiple-of-k](https://github.com/abhasx/DSA-In-Java-/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/abhasx/DSA-In-Java-/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/abhasx/DSA-In-Java-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/abhasx/DSA-In-Java-/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/abhasx/DSA-In-Java-/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/abhasx/DSA-In-Java-/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/abhasx/DSA-In-Java-/tree/master/3875-construct-uniform-parity-array-i) |
@@ -250,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/abhasx/DSA-In-Java-/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3524-find-x-value-of-array-i](https://github.com/abhasx/DSA-In-Java-/tree/master/3524-find-x-value-of-array-i) |
 | [3665-twisted-mirror-path-count](https://github.com/abhasx/DSA-In-Java-/tree/master/3665-twisted-mirror-path-count) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/abhasx/DSA-In-Java-/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/abhasx/DSA-In-Java-/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Greedy
 |  |
